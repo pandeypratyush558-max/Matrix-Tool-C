@@ -78,7 +78,6 @@ Future Improvements
 - Scalar multiplication
 - Matrix determinant
 - Matrix inverse
-- Better terminal interface with ANSI colors
 - Improved input validation
 - Error handling
 
@@ -88,4 +87,4 @@ Author
 
 Pratyush Pandey
 
-This project is part of my journey toward learning C, C++, game engine development, and computer graphics.
+This project is part of my journey toward learning C, C++ and game engine development
